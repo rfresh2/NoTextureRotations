@@ -9,5 +9,10 @@
   "yacl3.config.enum.Mode.no_rotations": "No Rotations",
   "yacl3.config.enum.Mode.secure_random": "Random",
   "yacl3.config.enum.Mode.random_offset": "Stable Random",
-  "yacl3.config.enum.Mode.repeating_section": "Repeating Section"
+  "yacl3.config.enum.Mode.repeating_section": "Repeating Section",
+  "ntr.command.response": "[NoTextureRotations] %s",
+  "ntr.command.toggleTextureRotations": "Texture rotations %s",
+  "ntr.command.toggleOffsets": "Offsets %s",
+  "ntr.command.disabled": "disabled",
+  "ntr.command.enabled": "enabled"
 }
