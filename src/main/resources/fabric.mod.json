@@ -25,8 +25,7 @@
 		"notexturerotations.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.15",
-		"fabric-api": "*"
+		"fabricloader": ">=0.15"
 	},
     "recommends": {
         "yet_another_config_lib": "*"
